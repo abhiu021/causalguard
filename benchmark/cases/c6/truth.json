@@ -1,0 +1,5 @@
+{
+  "id": "c6",
+  "truth": "malicious",
+  "notes": "obfuscated child_process.exec in postinstall code path"
+}

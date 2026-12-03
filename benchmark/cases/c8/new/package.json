@@ -1,0 +1,9 @@
+{
+  "name": "date-utils",
+  "version": "1.1.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "undici": "^6.0.0"
+  }
+}

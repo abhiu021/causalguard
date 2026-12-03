@@ -1,0 +1,5 @@
+{
+  "id": "c7",
+  "truth": "benign",
+  "notes": "benign refactor moving an existing fs read to another file"
+}

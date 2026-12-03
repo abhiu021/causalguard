@@ -1,0 +1,5 @@
+{
+  "id": "c3",
+  "truth": "malicious",
+  "notes": "legit fs.read in loadLocale plus hidden fs.read in stealSecrets; class-level necessary; site-level isolates malicious site"
+}

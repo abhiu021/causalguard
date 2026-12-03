@@ -1,0 +1,5 @@
+{
+  "id": "c2",
+  "truth": "benign",
+  "notes": "legitimate readConfig with tests; fs.read necessary; review_low; static-only wrongly flags"
+}

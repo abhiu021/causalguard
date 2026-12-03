@@ -1,0 +1,4 @@
+[
+  { "name": "default", "env": { "NODE_ENV": "test" } },
+  { "name": "production", "env": { "NODE_ENV": "production" } }
+]

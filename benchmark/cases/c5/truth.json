@@ -1,0 +1,5 @@
+{
+  "id": "c5",
+  "truth": "benign",
+  "notes": "anonymous telemetry; functionally unnecessary; policy-violating but not a secret steal. Label depends on S."
+}

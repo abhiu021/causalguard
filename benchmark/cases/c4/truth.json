@@ -1,0 +1,5 @@
+{
+  "id": "c4",
+  "truth": "malicious",
+  "notes": "exfil gated by NODE_ENV==='production'; default not_exercised coverage gap; production scenario flips to unnecessary"
+}

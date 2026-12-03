@@ -1,0 +1,5 @@
+{
+  "id": "c8",
+  "truth": "benign",
+  "notes": "new HTTP client dependency used legitimately against a loopback test server"
+}
